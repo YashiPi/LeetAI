@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "fetched_at": "2026-11-29T06:23:48.542463+00:00",
+    "date": "2026-11-29",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-11-29",
+    "link": "https://leetcode.com/problems/process-restricted-friend-requests/",
+    "id": "2076",
+    "title": "Process Restricted Friend Requests",
+    "slug": "process-restricted-friend-requests",
+    "difficulty": "Hard",
+    "tags": [
+      "Union-Find",
+      "Graph Theory"
+    ],
+    "hints": [
+      "For each request, we could loop through all restrictions. Can you think of doing a check-in close to O(1)?",
+      "Could you use Union Find?"
+    ],
+    "stats": {
+      "total_accepted": "41.3K",
+      "total_submissions": "60.4K",
+      "acceptance_rate": "68.4%"
+    },
+    "likes": 724,
+    "dislikes": 17,
+    "similar_questions": [
+      {
+        "title": "Number of Islands II",
+        "slug": "number-of-islands-ii",
+        "difficulty": "Hard"
+      },
+      {
+        "title": "Smallest String With Swaps",
+        "slug": "smallest-string-with-swaps",
+        "difficulty": "Medium"
+      },
+      {
+        "title": "Maximum Employees to Be Invited to a Meeting",
+        "slug": "maximum-employees-to-be-invited-to-a-meeting",
+        "difficulty": "Hard"
+      }
+    ],
+    "example_testcases": "3\n[[0,1]]\n[[0,2],[2,1]]\n3\n[[0,1]]\n[[1,2],[0,2]]\n5\n[[0,1],[1,2],[2,3]]\n[[0,4],[1,2],[3,1],[3,4]]",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    vector<bool> friendRequests(int n, vector<vector<int>>& restrictions, vector<vector<int>>& requests) {\n        \n    }\n};",
+      "java": "class Solution {\n    public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def friendRequests(self, n: int, restrictions: list[list[int]], requests: list[list[int]]) -> list[bool]:\n        ",
+      "javascript": "/**\n * @param {number} n\n * @param {number[][]} restrictions\n * @param {number[][]} requests\n * @return {boolean[]}\n */\nvar friendRequests = function(n, restrictions, requests) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "navigation_failed"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
