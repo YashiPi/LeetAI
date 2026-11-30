@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "fetched_at": "2026-11-30T06:57:43.935357+00:00",
+    "date": "2026-11-30",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-11-30",
+    "link": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+    "id": "1357",
+    "title": "Apply Discount Every n Orders",
+    "slug": "apply-discount-every-n-orders",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Design"
+    ],
+    "hints": [
+      "Keep track of the count of the customers.",
+      "Check if the count of the customers is divisible by n then apply the discount formula."
+    ],
+    "stats": {
+      "total_accepted": "51.3K",
+      "total_submissions": "69.9K",
+      "acceptance_rate": "73.4%"
+    },
+    "likes": 268,
+    "dislikes": 238,
+    "similar_questions": [
+      {
+        "title": "Apply Discount to Prices",
+        "slug": "apply-discount-to-prices",
+        "difficulty": "Medium"
+      }
+    ],
+    "example_testcases": "[\"Cashier\",\"getBill\",\"getBill\",\"getBill\",\"getBill\",\"getBill\",\"getBill\",\"getBill\"]\n[[3,50,[1,2,3,4,5,6,7],[100,200,300,400,300,200,100]],[[1,2],[1,2]],[[3,7],[10,10]],[[1,2,3,4,5,6,7],[1,1,1,1,1,1,1]],[[4],[10]],[[7,3],[10,10]],[[7,5,3,1,6,4,2],[10,10,10,9,9,9,7]],[[2,3,5],[5,3,2]]]",
+    "starter_codes": {
+      "cpp": "class Cashier {\npublic:\n    Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {\n        \n    }\n    \n    double getBill(vector<int> product, vector<int> amount) {\n        \n    }\n};\n\n/**\n * Your Cashier object will be instantiated and called as such:\n * Cashier* obj = new Cashier(n, discount, products, prices);\n * double param_1 = obj->getBill(product,amount);\n */",
+      "java": "class Cashier {\n\n    public Cashier(int n, int discount, int[] products, int[] prices) {\n        \n    }\n    \n    public double getBill(int[] product, int[] amount) {\n        \n    }\n}\n\n/**\n * Your Cashier object will be instantiated and called as such:\n * Cashier obj = new Cashier(n, discount, products, prices);\n * double param_1 = obj.getBill(product,amount);\n */",
+      "python3": "class Cashier:\n\n    def __init__(self, n: int, discount: int, products: list[int], prices: list[int]):\n        \n\n    def getBill(self, product: list[int], amount: list[int]) -> float:\n        \n\n\n# Your Cashier object will be instantiated and called as such:\n# obj = Cashier(n, discount, products, prices)\n# param_1 = obj.getBill(product,amount)",
+      "javascript": "/**\n * @param {number} n\n * @param {number} discount\n * @param {number[]} products\n * @param {number[]} prices\n */\nvar Cashier = function(n, discount, products, prices) {\n    \n};\n\n/** \n * @param {number[]} product \n * @param {number[]} amount\n * @return {number}\n */\nCashier.prototype.getBill = function(product, amount) {\n    \n};\n\n/** \n * Your Cashier object will be instantiated and called as such:\n * var obj = new Cashier(n, discount, products, prices)\n * var param_1 = obj.getBill(product,amount)\n */"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
