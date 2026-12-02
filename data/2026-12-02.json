@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T20:42:15.488401+00:00",
+    "date": "2026-12-02",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-02",
+    "link": "https://leetcode.com/problems/smallest-string-with-swaps/",
+    "id": "1202",
+    "title": "Smallest String With Swaps",
+    "slug": "smallest-string-with-swaps",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Sorting"
+    ],
+    "hints": [
+      "Think of it as a graph problem.",
+      "Consider the pairs as connected nodes in the graph, what can you do with a connected component of indices ?",
+      "We can sort each connected component alone to get the lexicographically minimum string."
+    ],
+    "stats": {
+      "total_accepted": "215.3K",
+      "total_submissions": "323.5K",
+      "acceptance_rate": "66.6%"
+    },
+    "likes": 4186,
+    "dislikes": 177,
+    "similar_questions": [
+      {
+        "title": "Minimize Hamming Distance After Swap Operations",
+        "slug": "minimize-hamming-distance-after-swap-operations",
+        "difficulty": "Medium"
+      },
+      {
+        "title": "Process Restricted Friend Requests",
+        "slug": "process-restricted-friend-requests",
+        "difficulty": "Hard"
+      },
+      {
+        "title": "Largest Number After Digit Swaps by Parity",
+        "slug": "largest-number-after-digit-swaps-by-parity",
+        "difficulty": "Easy"
+      },
+      {
+        "title": "Lexicographically Smallest Beautiful String",
+        "slug": "lexicographically-smallest-beautiful-string",
+        "difficulty": "Hard"
+      },
+      {
+        "title": "Make Lexicographically Smallest Array by Swapping Elements",
+        "slug": "make-lexicographically-smallest-array-by-swapping-elements",
+        "difficulty": "Medium"
+      }
+    ],
+    "example_testcases": "\"dcab\"\n[[0,3],[1,2]]\n\"dcab\"\n[[0,3],[1,2],[0,2]]\n\"cba\"\n[[0,1],[1,2]]",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {\n        \n    }\n};",
+      "java": "class Solution {\n    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def smallestStringWithSwaps(self, s: str, pairs: list[list[int]]) -> str:\n        ",
+      "javascript": "/**\n * @param {string} s\n * @param {number[][]} pairs\n * @return {string}\n */\nvar smallestStringWithSwaps = function(s, pairs) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
