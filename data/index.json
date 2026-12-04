@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-04",
+    "id": "3884",
+    "title": "First Matching Character From Both Ends",
+    "slug": "first-matching-character-from-both-ends",
+    "difficulty": "Easy",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ],
+    "link": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-02",
     "id": "1202",
     "title": "Smallest String With Swaps",
