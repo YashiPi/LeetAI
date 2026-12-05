@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-05T06:42:24.203420+00:00",
+    "date": "2026-12-05",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-05",
+    "link": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+    "id": "3561",
+    "title": "Resulting String After Adjacent Removals",
+    "slug": "resulting-string-after-adjacent-removals",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Stack",
+      "Simulation"
+    ],
+    "hints": [
+      "Traverse the string from left to right and use a stack to perform the removals."
+    ],
+    "stats": {
+      "total_accepted": "55K",
+      "total_submissions": "85.8K",
+      "acceptance_rate": "64.1%"
+    },
+    "likes": 169,
+    "dislikes": 5,
+    "similar_questions": [],
+    "example_testcases": "\"abc\"\n\"adcb\"\n\"zadb\"",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    string resultingString(string s) {\n        \n    }\n};",
+      "java": "class Solution {\n    public String resultingString(String s) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def resultingString(self, s: str) -> str:\n        ",
+      "javascript": "/**\n * @param {string} s\n * @return {string}\n */\nvar resultingString = function(s) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
