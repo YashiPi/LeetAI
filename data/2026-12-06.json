@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-06T06:29:39.518263+00:00",
+    "date": "2026-12-06",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-06",
+    "link": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "id": "2097",
+    "title": "Valid Arrangement of Pairs",
+    "slug": "valid-arrangement-of-pairs",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Depth-First Search",
+      "Graph Theory",
+      "Eulerian Circuit",
+      "Eulerian Path",
+      "Semi-Eulerian Graph"
+    ],
+    "hints": [
+      "Could you convert this into a graph problem?",
+      "Consider the pairs as edges and each number as a node.",
+      "We have to find an Eulerian path of this graph. Hierholzer’s algorithm can be used."
+    ],
+    "stats": {
+      "total_accepted": "99.4K",
+      "total_submissions": "144.7K",
+      "acceptance_rate": "68.7%"
+    },
+    "likes": 1165,
+    "dislikes": 59,
+    "similar_questions": [
+      {
+        "title": "Reconstruct Itinerary",
+        "slug": "reconstruct-itinerary",
+        "difficulty": "Hard"
+      },
+      {
+        "title": "Find if Path Exists in Graph",
+        "slug": "find-if-path-exists-in-graph",
+        "difficulty": "Easy"
+      }
+    ],
+    "example_testcases": "[[5,1],[4,5],[11,9],[9,4]]\n[[1,3],[3,2],[2,1]]\n[[1,2],[1,3],[2,1]]",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {\n        \n    }\n};",
+      "java": "class Solution {\n    public int[][] validArrangement(int[][] pairs) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def validArrangement(self, pairs: list[list[int]]) -> list[list[int]]:\n        ",
+      "javascript": "/**\n * @param {number[][]} pairs\n * @return {number[][]}\n */\nvar validArrangement = function(pairs) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "navigation_failed"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}

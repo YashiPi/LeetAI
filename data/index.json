@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-06",
+    "id": "2097",
+    "title": "Valid Arrangement of Pairs",
+    "slug": "valid-arrangement-of-pairs",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Depth-First Search",
+      "Graph Theory",
+      "Eulerian Circuit",
+      "Eulerian Path",
+      "Semi-Eulerian Graph"
+    ],
+    "link": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-05",
     "id": "3561",
     "title": "Resulting String After Adjacent Removals",
