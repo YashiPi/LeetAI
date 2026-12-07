@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-07T06:59:40.724932+00:00",
+    "date": "2026-12-07",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-07",
+    "link": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+    "id": "2086",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Dynamic Programming",
+      "Greedy"
+    ],
+    "hints": [
+      "When is it impossible to feed all the hamsters?",
+      "When one or more hamsters do not have an empty space adjacent to it.",
+      "Assuming all previous hamsters are fed. If there is a hamster at index i and you are able to place a bucket at index i - 1 or i + 1, where should you put it?",
+      "It is always better to place a bucket at index i + 1 because it can feed the next hamster as well."
+    ],
+    "stats": {
+      "total_accepted": "53.3K",
+      "total_submissions": "95.5K",
+      "acceptance_rate": "55.8%"
+    },
+    "likes": 673,
+    "dislikes": 34,
+    "similar_questions": [
+      {
+        "title": "Maximum Number of People That Can Be Caught in Tag",
+        "slug": "maximum-number-of-people-that-can-be-caught-in-tag",
+        "difficulty": "Medium"
+      },
+      {
+        "title": "Brightest Position on Street",
+        "slug": "brightest-position-on-street",
+        "difficulty": "Medium"
+      }
+    ],
+    "example_testcases": "\"H..H\"\n\".H.H.\"\n\".HHH.\"",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    int minimumBuckets(string hamsters) {\n        \n    }\n};",
+      "java": "class Solution {\n    public int minimumBuckets(String hamsters) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def minimumBuckets(self, hamsters: str) -> int:\n        ",
+      "javascript": "/**\n * @param {string} hamsters\n * @return {number}\n */\nvar minimumBuckets = function(hamsters) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "navigation_failed"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
