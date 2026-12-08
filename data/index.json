@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "id": "2256",
+    "title": "Minimum Average Difference",
+    "slug": "minimum-average-difference",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ],
+    "link": "https://leetcode.com/problems/minimum-average-difference/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-07",
     "id": "2086",
     "title": "Minimum Number of Food Buckets to Feed the Hamsters",
