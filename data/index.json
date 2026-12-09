@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "id": "2301",
+    "title": "Match Substring After Replacement",
+    "slug": "match-substring-after-replacement",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "String Matching"
+    ],
+    "link": "https://leetcode.com/problems/match-substring-after-replacement/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-08",
     "id": "2256",
     "title": "Minimum Average Difference",
