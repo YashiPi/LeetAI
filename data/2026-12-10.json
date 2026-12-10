@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-10T13:44:40.286028+00:00",
+    "date": "2026-12-10",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-10",
+    "link": "https://leetcode.com/problems/replace-elements-in-an-array/",
+    "id": "2295",
+    "title": "Replace Elements in an Array",
+    "slug": "replace-elements-in-an-array",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ],
+    "hints": [
+      "Can you think of a data structure that will allow you to store the position of each number?",
+      "Use that data structure to instantly replace a number with its new value."
+    ],
+    "stats": {
+      "total_accepted": "104.1K",
+      "total_submissions": "151.8K",
+      "acceptance_rate": "68.6%"
+    },
+    "likes": 858,
+    "dislikes": 46,
+    "similar_questions": [
+      {
+        "title": "Find All Numbers Disappeared in an Array",
+        "slug": "find-all-numbers-disappeared-in-an-array",
+        "difficulty": "Easy"
+      },
+      {
+        "title": "Maximum Number of Integers to Choose From a Range I",
+        "slug": "maximum-number-of-integers-to-choose-from-a-range-i",
+        "difficulty": "Medium"
+      },
+      {
+        "title": "Maximum Number of Integers to Choose From a Range II",
+        "slug": "maximum-number-of-integers-to-choose-from-a-range-ii",
+        "difficulty": "Medium"
+      }
+    ],
+    "example_testcases": "[1,2,4,6]\n[[1,3],[4,7],[6,1]]\n[1,2]\n[[1,3],[2,1],[3,2]]",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {\n        \n    }\n};",
+      "java": "class Solution {\n    public int[] arrayChange(int[] nums, int[][] operations) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def arrayChange(self, nums: list[int], operations: list[list[int]]) -> list[int]:\n        ",
+      "javascript": "/**\n * @param {number[]} nums\n * @param {number[][]} operations\n * @return {number[]}\n */\nvar arrayChange = function(nums, operations) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "navigation_failed"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
