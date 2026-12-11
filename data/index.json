@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "id": "3983",
+    "title": "Subsequence After One Replacement",
+    "slug": "subsequence-after-one-replacement",
+    "difficulty": "Medium",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ],
+    "link": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-10",
     "id": "2295",
     "title": "Replace Elements in an Array",
