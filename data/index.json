@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-12",
+    "id": "3732",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "slug": "maximum-product-of-three-elements-after-one-replacement",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Math",
+      "Greedy",
+      "Sorting"
+    ],
+    "link": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-11",
     "id": "3983",
     "title": "Subsequence After One Replacement",
