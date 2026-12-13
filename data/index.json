@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-13",
+    "id": "1844",
+    "title": "Replace All Digits with Characters",
+    "slug": "replace-all-digits-with-characters",
+    "difficulty": "Easy",
+    "tags": [
+      "String"
+    ],
+    "link": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-12",
     "id": "3732",
     "title": "Maximum Product of Three Elements After One Replacement",
