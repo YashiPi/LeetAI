@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-14",
+    "id": "2088",
+    "title": "Count Fertile Pyramids in a Land",
+    "slug": "count-fertile-pyramids-in-a-land",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "link": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-13",
     "id": "1844",
     "title": "Replace All Digits with Characters",

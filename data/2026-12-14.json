@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-14T13:04:19.088959+00:00",
+    "date": "2026-12-14",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-14",
+    "link": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+    "id": "2088",
+    "title": "Count Fertile Pyramids in a Land",
+    "slug": "count-fertile-pyramids-in-a-land",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "hints": [
+      "Think about how dynamic programming can help solve the problem.",
+      "For any fixed cell (r, c), can you calculate the maximum height of the pyramid for which it is the apex? Let us denote this value as dp[r][c].",
+      "How will the values at dp[r+1][c-1] and dp[r+1][c+1] help in determining the value at dp[r][c]?",
+      "For the cell (r, c), is there a relation between the number of pyramids for which it serves as the apex and dp[r][c]? How does it help in calculating the answer?"
+    ],
+    "stats": {
+      "total_accepted": "42K",
+      "total_submissions": "53K",
+      "acceptance_rate": "79.3%"
+    },
+    "likes": 508,
+    "dislikes": 25,
+    "similar_questions": [
+      {
+        "title": "Count Square Submatrices with All Ones",
+        "slug": "count-square-submatrices-with-all-ones",
+        "difficulty": "Medium"
+      },
+      {
+        "title": "Get Biggest Three Rhombus Sums in a Grid",
+        "slug": "get-biggest-three-rhombus-sums-in-a-grid",
+        "difficulty": "Medium"
+      }
+    ],
+    "example_testcases": "[[0,1,1,0],[1,1,1,1]]\n[[1,1,1],[1,1,1]]\n[[1,1,1,1,0],[1,1,1,1,1],[1,1,1,1,1],[0,1,0,0,1]]",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    int countPyramids(vector<vector<int>>& grid) {\n        \n    }\n};",
+      "java": "class Solution {\n    public int countPyramids(int[][] grid) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def countPyramids(self, grid: list[list[int]]) -> int:\n        ",
+      "javascript": "/**\n * @param {number[][]} grid\n * @return {number}\n */\nvar countPyramids = function(grid) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
