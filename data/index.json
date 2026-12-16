@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "id": "3738",
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "link": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-15",
     "id": "1992",
     "title": "Find All Groups of Farmland",
