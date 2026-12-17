@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "id": "3872",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Enumeration"
+    ],
+    "link": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-16",
     "id": "3738",
     "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
