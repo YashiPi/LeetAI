@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-18T04:30:57.424100+00:00",
+    "date": "2026-12-18",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-18",
+    "link": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+    "id": "3500",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "slug": "minimum-cost-to-divide-array-into-subarrays",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Prefix Sum",
+      "Li Chao Tree"
+    ],
+    "hints": [
+      "<code>dp[i]</code> is the minimum cost to split the array suffix starting at <code>i</code>.",
+      "Observe that no matter how many subarrays we have, if we have the first subarray on the left, the total cost of the previous subarrays increases by <code>k * total_cost_of_the_subarray</code>. This is because when we increase <code>i</code> to <code>(i + 1)</code>, the cost increase is just the suffix sum of the cost array."
+    ],
+    "stats": {
+      "total_accepted": "12.5K",
+      "total_submissions": "28.2K",
+      "acceptance_rate": "44.5%"
+    },
+    "likes": 114,
+    "dislikes": 15,
+    "similar_questions": [
+      {
+        "title": "Minimum Cost to Split an Array",
+        "slug": "minimum-cost-to-split-an-array",
+        "difficulty": "Hard"
+      }
+    ],
+    "example_testcases": "[3,1,4]\n[4,6,6]\n1\n[4,8,5,1,14,2,2,12,1]\n[7,2,8,4,2,2,1,1,2]\n7",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    long long minimumCost(vector<int>& nums, vector<int>& cost, int k) {\n        \n    }\n};",
+      "java": "class Solution {\n    public long minimumCost(int[] nums, int[] cost, int k) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def minimumCost(self, nums: List[int], cost: List[int], k: int) -> int:\n        ",
+      "javascript": "/**\n * @param {number[]} nums\n * @param {number[]} cost\n * @param {number} k\n * @return {number}\n */\nvar minimumCost = function(nums, cost, k) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}

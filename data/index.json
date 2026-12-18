@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "id": "3500",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "slug": "minimum-cost-to-divide-array-into-subarrays",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Prefix Sum",
+      "Li Chao Tree"
+    ],
+    "link": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-17",
     "id": "3872",
     "title": "Longest Arithmetic Sequence After Changing At Most One Element",
