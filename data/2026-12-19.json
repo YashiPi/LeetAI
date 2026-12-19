@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-19T04:24:53.074088+00:00",
+    "date": "2026-12-19",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-19",
+    "link": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+    "id": "1961",
+    "title": "Check If String Is a Prefix of Array",
+    "slug": "check-if-string-is-a-prefix-of-array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "String"
+    ],
+    "hints": [
+      "There are only words.length prefix strings.",
+      "Create all of them and see if s is one of them."
+    ],
+    "stats": {
+      "total_accepted": "104K",
+      "total_submissions": "189.4K",
+      "acceptance_rate": "54.9%"
+    },
+    "likes": 583,
+    "dislikes": 114,
+    "similar_questions": [
+      {
+        "title": "Count Prefixes of a Given String",
+        "slug": "count-prefixes-of-a-given-string",
+        "difficulty": "Easy"
+      }
+    ],
+    "example_testcases": "\"iloveleetcode\"\n[\"i\",\"love\",\"leetcode\",\"apples\"]\n\"iloveleetcode\"\n[\"apples\",\"i\",\"love\",\"leetcode\"]",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    bool isPrefixString(string s, vector<string>& words) {\n        \n    }\n};",
+      "java": "class Solution {\n    public boolean isPrefixString(String s, String[] words) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def isPrefixString(self, s: str, words: list[str]) -> bool:\n        ",
+      "javascript": "/**\n * @param {string} s\n * @param {string[]} words\n * @return {boolean}\n */\nvar isPrefixString = function(s, words) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
