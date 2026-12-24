@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-24T05:21:53.115478+00:00",
+    "date": "2026-12-24",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-24",
+    "link": "https://leetcode.com/problems/bulb-switcher/",
+    "id": "319",
+    "title": "Bulb Switcher",
+    "slug": "bulb-switcher",
+    "difficulty": "Medium",
+    "tags": [
+      "Math",
+      "Brainteaser"
+    ],
+    "hints": [],
+    "stats": {
+      "total_accepted": "354.7K",
+      "total_submissions": "617.1K",
+      "acceptance_rate": "57.5%"
+    },
+    "likes": 3095,
+    "dislikes": 3269,
+    "similar_questions": [
+      {
+        "title": "Bulb Switcher II",
+        "slug": "bulb-switcher-ii",
+        "difficulty": "Medium"
+      },
+      {
+        "title": "Minimum Number of K Consecutive Bit Flips",
+        "slug": "minimum-number-of-k-consecutive-bit-flips",
+        "difficulty": "Hard"
+      },
+      {
+        "title": "Number of Times Binary String Is Prefix-Aligned",
+        "slug": "number-of-times-binary-string-is-prefix-aligned",
+        "difficulty": "Medium"
+      },
+      {
+        "title": "Find the Pivot Integer",
+        "slug": "find-the-pivot-integer",
+        "difficulty": "Easy"
+      }
+    ],
+    "example_testcases": "3\n0\n1",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    int bulbSwitch(int n) {\n        \n    }\n};",
+      "java": "class Solution {\n    public int bulbSwitch(int n) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def bulbSwitch(self, n: int) -> int:\n        ",
+      "javascript": "/**\n * @param {number} n\n * @return {number}\n */\nvar bulbSwitch = function(n) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}

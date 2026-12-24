@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-24",
+    "id": "319",
+    "title": "Bulb Switcher",
+    "slug": "bulb-switcher",
+    "difficulty": "Medium",
+    "tags": [
+      "Math",
+      "Brainteaser"
+    ],
+    "link": "https://leetcode.com/problems/bulb-switcher/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-23",
     "id": "2262",
     "title": "Total Appeal of A String",
