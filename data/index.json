@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-25",
+    "id": "672",
+    "title": "Bulb Switcher II",
+    "slug": "bulb-switcher-ii",
+    "difficulty": "Medium",
+    "tags": [
+      "Math",
+      "Bit Manipulation",
+      "Depth-First Search",
+      "Breadth-First Search"
+    ],
+    "link": "https://leetcode.com/problems/bulb-switcher-ii/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-24",
     "id": "319",
     "title": "Bulb Switcher",
