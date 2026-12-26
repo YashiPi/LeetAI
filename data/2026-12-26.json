@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-26T05:10:05.557265+00:00",
+    "date": "2026-12-26",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-26",
+    "link": "https://leetcode.com/problems/toggle-light-bulbs/",
+    "id": "3842",
+    "title": "Toggle Light Bulbs",
+    "slug": "toggle-light-bulbs",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Sorting",
+      "Simulation"
+    ],
+    "hints": [
+      "Simulate as described"
+    ],
+    "stats": {
+      "total_accepted": "84K",
+      "total_submissions": "113.8K",
+      "acceptance_rate": "73.9%"
+    },
+    "likes": 110,
+    "dislikes": 4,
+    "similar_questions": [],
+    "example_testcases": "[10,30,20,10]\n[100,100]",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    vector<int> toggleLightBulbs(vector<int>& bulbs) {\n        \n    }\n};",
+      "java": "class Solution {\n    public List<Integer> toggleLightBulbs(List<Integer> bulbs) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:\n        ",
+      "javascript": "/**\n * @param {number[]} bulbs\n * @return {number[]}\n */\nvar toggleLightBulbs = function(bulbs) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "navigation_failed"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}
