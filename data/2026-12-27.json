@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-27T04:55:32.060871+00:00",
+    "date": "2026-12-27",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-27",
+    "link": "https://leetcode.com/problems/traffic-signal-color/",
+    "id": "3894",
+    "title": "Traffic Signal Color",
+    "slug": "traffic-signal-color",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "String",
+      "Simulation"
+    ],
+    "hints": [
+      "Simulate as described"
+    ],
+    "stats": {
+      "total_accepted": "75.1K",
+      "total_submissions": "88.5K",
+      "acceptance_rate": "84.8%"
+    },
+    "likes": 90,
+    "dislikes": 23,
+    "similar_questions": [],
+    "example_testcases": "60\n5",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    string trafficSignal(int timer) {\n        \n    }\n};",
+      "java": "class Solution {\n    public String trafficSignal(int timer) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def trafficSignal(self, timer: int) -> str:\n        ",
+      "javascript": "/**\n * @param {number} timer\n * @return {string}\n */\nvar trafficSignal = function(timer) {\n    \n};"
+    }
+  },
+  "editorial": {
+    "available": false,
+    "reason": "navigation_failed"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}

@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-27",
+    "id": "3894",
+    "title": "Traffic Signal Color",
+    "slug": "traffic-signal-color",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "String",
+      "Simulation"
+    ],
+    "link": "https://leetcode.com/problems/traffic-signal-color/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-26",
     "id": "3842",
     "title": "Toggle Light Bulbs",
