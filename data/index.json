@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "id": "3964",
+    "title": "Minimum Lights to Illuminate a Road",
+    "slug": "minimum-lights-to-illuminate-a-road",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ],
+    "link": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-27",
     "id": "3894",
     "title": "Traffic Signal Color",
