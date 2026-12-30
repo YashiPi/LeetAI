@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-30T05:31:13.149756+00:00",
+    "date": "2026-12-30",
+    "ai_explanation_status": "pending"
+  },
+  "problem": {
+    "date": "2026-12-30",
+    "link": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+    "id": "2053",
+    "title": "Kth Distinct String in an Array",
+    "slug": "kth-distinct-string-in-an-array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "hints": [
+      "Try 'mapping' the strings to check if they are unique or not."
+    ],
+    "stats": {
+      "total_accepted": "305.7K",
+      "total_submissions": "369.1K",
+      "acceptance_rate": "82.8%"
+    },
+    "likes": 1392,
+    "dislikes": 54,
+    "similar_questions": [
+      {
+        "title": "Count Common Words With One Occurrence",
+        "slug": "count-common-words-with-one-occurrence",
+        "difficulty": "Easy"
+      }
+    ],
+    "example_testcases": "[\"d\",\"b\",\"c\",\"b\",\"c\",\"a\"]\n2\n[\"aaa\",\"aa\",\"a\"]\n1\n[\"a\",\"b\",\"a\"]\n3",
+    "starter_codes": {
+      "cpp": "class Solution {\npublic:\n    string kthDistinct(vector<string>& arr, int k) {\n        \n    }\n};",
+      "java": "class Solution {\n    public String kthDistinct(String[] arr, int k) {\n        \n    }\n}",
+      "python3": "class Solution:\n    def kthDistinct(self, arr: list[str], k: int) -> str:\n        ",
+      "javascript": "/**\n * @param {string[]} arr\n * @param {number} k\n * @return {string}\n */\nvar kthDistinct = function(arr, k) {\n    \n};"
+    },
+    "description": "A distinct string is a string that is present only once in an array.\n\nGiven an array of strings arr, and an integer k, return the kth distinct string present in arr. If there are fewer than k distinct strings, return an empty string \"\".\n\nNote that the strings are considered in the order in which they appear in the array.\n\n \n\nOriginal\nC++\nExample 1:\n\nInput: arr = [\"d\",\"b\",\"c\",\"b\",\"c\",\"a\"], k = 2\nOutput: \"a\"\nExplanation:\nThe only distinct strings in arr are \"d\" and \"a\".\n\"d\" appears 1st, so it is the 1st distinct string.\n\"a\" appears 2nd, so it is the 2nd distinct string.\nSince k == 2, \"a\" is returned. \n\n\nExample 2:\n\nInput: arr = [\"aaa\",\"aa\",\"a\"], k = 1\nOutput: \"aaa\"\nExplanation:\nAll strings in arr are distinct, so the 1st string \"aaa\" is returned.\n\n\nExample 3:\n\nInput: arr = [\"a\",\"b\",\"a\"], k = 3\nOutput: \"\"\nExplanation:\nThe only distinct string is \"b\". Since there are fewer than 3 distinct strings, we return an empty string \"\".\n\n\n \n\nConstraints:\n\n1 <= k <= arr.length <= 1000\n1 <= arr[i].length <= 5\narr[i] consists of lowercase English letters.",
+    "description_html": "<p>A <strong>distinct string</strong> is a string that is present only <strong>once</strong> in an array.</p>\n\n<p>Given an array of strings <code>arr</code>, and an integer <code>k</code>, return <em>the </em><code>k<sup>th</sup></code><em> <strong>distinct string</strong> present in </em><code>arr</code>. If there are <strong>fewer</strong> than <code>k</code> distinct strings, return <em>an <strong>empty string </strong></em><code>\"\"</code>.</p>\n\n<p>Note that the strings are considered in the <strong>order in which they appear</strong> in the array.</p>\n\n<p>&nbsp;</p>\n<p><span class=\"float-right -my-0.5 ml-2 inline-flex select-none items-center\" data-example-lang-controls=\"\"><span role=\"group\" class=\"inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5\" data-example-lang-toggle=\"\"><button type=\"button\" aria-pressed=\"true\" class=\"h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground\">Original</button><button type=\"button\" aria-pressed=\"false\" class=\"h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground\">C++</button></span></span><strong class=\"example\">Example 1:</strong></p>\n\n<pre><strong>Input:</strong> arr = [\"d\",\"b\",\"c\",\"b\",\"c\",\"a\"], k = 2\n<strong>Output:</strong> \"a\"\n<strong>Explanation:</strong>\nThe only distinct strings in arr are \"d\" and \"a\".\n\"d\" appears 1<sup>st</sup>, so it is the 1<sup>st</sup> distinct string.\n\"a\" appears 2<sup>nd</sup>, so it is the 2<sup>nd</sup> distinct string.\nSince k == 2, \"a\" is returned. \n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre><strong>Input:</strong> arr = [\"aaa\",\"aa\",\"a\"], k = 1\n<strong>Output:</strong> \"aaa\"\n<strong>Explanation:</strong>\nAll strings in arr are distinct, so the 1<sup>st</sup> string \"aaa\" is returned.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre><strong>Input:</strong> arr = [\"a\",\"b\",\"a\"], k = 3\n<strong>Output:</strong> \"\"\n<strong>Explanation:</strong>\nThe only distinct string is \"b\". Since there are fewer than 3 distinct strings, we return an empty string \"\".\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= k &lt;= arr.length &lt;= 1000</code></li>\n\t<li><code>1 &lt;= arr[i].length &lt;= 5</code></li>\n\t<li><code>arr[i]</code> consists of lowercase English letters.</li>\n</ul>\n"
+  },
+  "editorial": {
+    "available": false,
+    "reason": "content_not_rendered"
+  },
+  "community_solutions": {
+    "cpp": [],
+    "python3": [],
+    "javascript": [],
+    "java": []
+  },
+  "best_solution": {
+    "source_type": "none",
+    "explanation": "",
+    "codes": {
+      "cpp": "",
+      "python": "",
+      "javascript": "",
+      "java": ""
+    }
+  },
+  "ai_explanation": null
+}

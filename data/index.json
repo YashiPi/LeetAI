@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-30",
+    "id": "2053",
+    "title": "Kth Distinct String in an Array",
+    "slug": "kth-distinct-string-in-an-array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "link": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-29",
     "id": "3530",
     "title": "Maximum Profit from Valid Topological Order in DAG",
