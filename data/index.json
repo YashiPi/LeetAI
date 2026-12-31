@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-31",
+    "id": "1791",
+    "title": "Find Center of Star Graph",
+    "slug": "find-center-of-star-graph",
+    "difficulty": "Easy",
+    "tags": [
+      "Graph Theory"
+    ],
+    "link": "https://leetcode.com/problems/find-center-of-star-graph/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2026-12-30",
     "id": "2053",
     "title": "Kth Distinct String in an Array",
