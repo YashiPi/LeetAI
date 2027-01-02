@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "id": "1796",
+    "title": "Second Largest Digit in a String",
+    "slug": "second-largest-digit-in-a-string",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String"
+    ],
+    "link": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+    "solution_source": "none",
+    "has_editorial": false
+  },
+  {
     "date": "2027-01-01",
     "id": "278",
     "title": "First Bad Version",
